@@ -1,0 +1,12 @@
+[package]
+name = "rcrcpy-transport"
+description = "Host ADB wrapper for rcrcpy"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true

@@ -1,0 +1,10 @@
+[package]
+name = "rcrcpy-core"
+description = "Shared types and traits for rcrcpy"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror.workspace = true

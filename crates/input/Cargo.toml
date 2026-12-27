@@ -1,0 +1,14 @@
+[package]
+name = "rcrcpy-input"
+description = "Input control backends for rcrcpy"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+rcrcpy-core = { path = "../core" }
+rcrcpy-transport = { path = "../transport" }
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true

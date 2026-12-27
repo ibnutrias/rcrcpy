@@ -1,0 +1,29 @@
+[package]
+name = "rcrcpy"
+description = "Mirror and control Android recovery devices over ADB"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "rcrcpy"
+path = "src/main.rs"
+
+[features]
+default = []
+# Iced desktop GUI. Off by default to keep the default binary small.
+render-gui = ["dep:rcrcpy-render-gui"]
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+rcrcpy-capture = { path = "../capture" }
+rcrcpy-core = { path = "../core" }
+rcrcpy-input = { path = "../input" }
+rcrcpy-render-gui = { path = "../render-gui", optional = true }
+rcrcpy-transport = { path = "../transport" }
+tokio.workspace = true
+tracing.workspace = true
+tracing-appender.workspace = true
+tracing-subscriber.workspace = true
